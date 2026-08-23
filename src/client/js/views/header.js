@@ -6,8 +6,8 @@ const Header = () => {
   const nav = [
     {
       title: "Megan Klusey",
-      name: "home",
-      link: "#home",
+      name: "hero",
+      link: "#hero",
     },
     {
       title: "About",
@@ -30,7 +30,7 @@ const Header = () => {
     <header>
       <nav>
         {nav
-          .filter((item) => item.name == "home")
+          .filter((item) => item.name == "hero")
           .map((item, index) => (
             <h1 key={index} className="title-wrapper">
               <a className={`header-btn ${item.name} scroll`} href={item.link}>
@@ -43,7 +43,7 @@ const Header = () => {
           ))}
         <ul>
           {nav
-            .filter((item) => item.name != "home")
+            .filter((item) => item.name != "hero")
             .map((item, index) => (
               <li key={index} className={`${item.name}-wrapper`}>
                 <a className={`nav-list-btn ${item.name} scroll`} href={item.link}>

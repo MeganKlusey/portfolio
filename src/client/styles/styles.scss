@@ -59,10 +59,11 @@ body {
 
   button {
     position: fixed;
+    right: 40px;
+    top: 140px;
+    line-height: 20px;
     z-index: 100;
     border: 0;
-    top: 20px;
-    right: 40px;
     background: transparent;
     font-size: 40px;
     cursor: pointer;
