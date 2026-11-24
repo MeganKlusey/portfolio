@@ -68,7 +68,7 @@ window.onload = function () {
 
   function resizeHeader() {
     const isHomePage = window.location.pathname === "/";
-    const navItems = ["about", "work", "contact"];
+    const navItems = ["about", "portfolio", "contact"];
 
     const isShrunk = !isHomePage || document.documentElement.scrollTop > ($(window).width() > 676 ? 160 : 100);
 

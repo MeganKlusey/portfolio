@@ -12,11 +12,11 @@ import InternalOrdering from "../img/internal-ordering-new.png";
 import SEKO from "../img/seko.png";
 import DominoJewellery from "../img/domino-jewellery.png";
 
-const Work = () => {
+const Portfolio = () => {
   const projectTypes = [
     {
       type: "professional",
-      title: `Professional Projects (includes collaborative agency work)`,
+      title: `Professional Projects (includes collaborative agency portfolio)`,
       projects: [
         {
           title: "Internal Ordering (design + dev)",
@@ -133,10 +133,10 @@ const Work = () => {
   ];
 
   return (
-    <section className="work-container" id="work">
-      <div className="work-categories">
+    <section className="portfolio-container" id="portfolio">
+      <div className="portfolio-categories">
         {projectTypes.map((projectType, index) => (
-          <div key={index} className="work-category">
+          <div key={index} className="portfolio-category">
             {projectType.title && <h3 data-aos="zoom-in">{projectType.title}</h3>}
 
             <div className="thumbnails-container">
@@ -185,4 +185,4 @@ const Work = () => {
   );
 };
 
-export default Work;
+export default Portfolio;

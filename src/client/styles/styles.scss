@@ -2,7 +2,7 @@
 @use "./views/header.scss";
 @use "./views/hero.scss";
 @use "./views/about.scss";
-@use "./views/work.scss";
+@use "./views/portfolio.scss";
 @use "./views/contact.scss";
 @use "./views/internal-ordering.scss";
 
@@ -21,7 +21,7 @@ body {
   }
 
   .about-container,
-  .work-container,
+  .portfolio-container,
   .contact-container {
     display: flex;
     align-items: center;
@@ -34,7 +34,7 @@ body {
       width: 80%;
     }
 
-    &:not(.work-container) {
+    &:not(.portfolio-container) {
       width: 80%;
     }
 
@@ -44,7 +44,7 @@ body {
   }
 }
 
-.work-overlay {
+.portfolio-overlay {
   position: fixed;
   box-sizing: border-box;
   inset: 0;

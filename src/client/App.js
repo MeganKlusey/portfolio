@@ -4,7 +4,7 @@ import { BrowserRouter, Routes, Route, useNavigate } from "react-router-dom";
 import Header from "./js/views/header";
 import Hero from "./js/views/hero";
 import About from "./js/views/about";
-import Work from "./js/views/work";
+import Portfolio from "./js/views/portfolio";
 import Contact from "./js/views/contact";
 import InternalOrdering from "../client/js/views/internal-ordering";
 
@@ -13,7 +13,7 @@ import "../client/js/script";
 
 import "../client/styles/styles.scss";
 
-function WorkOverlay() {
+function PortfolioOverlay() {
   const navigate = useNavigate();
 
   React.useEffect(() => {
@@ -29,7 +29,7 @@ function WorkOverlay() {
   }, []);
 
   return (
-    <div className="work-overlay">
+    <div className="portfolio-overlay">
       <button onClick={() => navigate("/")}>×</button>
       <InternalOrdering />
     </div>
@@ -42,11 +42,11 @@ function App() {
       <Header />
       <Hero />
       <About />
-      <Work />
+      <Portfolio />
       <Contact />
 
       <Routes>
-        <Route path="/internal-ordering/" element={<WorkOverlay />} />
+        <Route path="/internal-ordering/" element={<PortfolioOverlay />} />
       </Routes>
     </BrowserRouter>
   );

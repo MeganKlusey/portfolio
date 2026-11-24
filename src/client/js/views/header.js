@@ -15,9 +15,9 @@ const Header = () => {
       link: "#about",
     },
     {
-      title: "Work",
-      name: "work",
-      link: "#work",
+      title: "Portfolio",
+      name: "portfolio",
+      link: "#portfolio",
     },
     {
       title: "Contact",

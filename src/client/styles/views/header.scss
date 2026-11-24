@@ -33,7 +33,7 @@ header {
 
     .title-wrapper,
     .about-wrapper,
-    .work-wrapper,
+    .portfolio-wrapper,
     .contact-wrapper {
       width: auto;
       position: relative;
@@ -83,9 +83,9 @@ header {
               -webkit-animation-name: shineAbout;
             }
 
-            &.work {
-              animation-name: shineWork;
-              -webkit-animation-name: shineWork;
+            &.portfolio {
+              animation-name: shinePortfolio;
+              -webkit-animation-name: shinePortfolio;
             }
 
             &.contact {
@@ -170,7 +170,7 @@ header {
   }
 }
 
-@keyframes shineWork {
+@keyframes shinePortfolio {
   0% {
     background-position: 380%;
   }
@@ -206,7 +206,7 @@ header {
   }
 }
 
-@-webkit-keyframes shineWork {
+@-webkit-keyframes shinePortfolio {
   0% {
     background-position: 380%;
   }
