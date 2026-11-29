@@ -1,183 +1,129 @@
 @use "../variables" as *;
 
-.portfolio-container {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
+.portfolio {
+  &__container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    width: 80%;
+    margin: 0 auto;
+  }
 
-  .portfolio-categories {
+  &__categories {
     display: flex;
     flex-direction: column;
     gap: 40px;
+  }
 
-    .portfolio-category {
+  &__category {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+
+    .thumbnails__container {
       display: flex;
-      flex-direction: column;
-      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 104px;
+      width: 100%;
 
-      h3 {
-        margin-bottom: 12px;
-        text-align: center;
-        color: $navy;
-      }
-
-      h4 {
-        margin-bottom: 2px;
-      }
-
-      .thumbnails-container {
+      .thumbnail__container {
+        border: 1px solid $grey-1;
         display: flex;
-        justify-content: center;
-        flex-wrap: wrap;
-        gap: 20px;
+        position: relative;
+        overflow: hidden;
+        flex-basis: 50%;
 
-        .thumbnail-container {
-          border: 1px solid $grey-1;
-          display: flex;
-          position: relative;
+        .thumbnail {
+          object-fit: contain;
+          height: 100%;
+          width: 100%;
 
-          .thumbnail-wrapper {
-            height: 0;
-            position: relative;
-            padding-bottom: 56.25%;
-            overflow: hidden;
-            width: 300px;
-
-            .thumbnail-overlay {
-              background: linear-gradient(to top right, $blue-1, $blue-2);
-              display: flex;
-              justify-content: center;
-              padding-bottom: 56.25%;
-              transform: translateY(100%);
-              width: 100%;
-
-              &.slide-up {
-                animation: slide-up 0.25s linear;
-                transform: translateY(0%);
-              }
-
-              &.slide-down {
-                animation: slide-down 0.125s linear;
-                transform: translateY(100%);
-              }
-
-              .overlay-content {
-                display: flex;
-                flex-direction: column;
-                align-items: center;
-                padding: 10px;
-                position: absolute;
-                height: calc(100% - 20px);
-                width: calc(100% - 20px);
-
-                .project-info {
-                  display: flex;
-                  flex-direction: column;
-                  align-items: center;
-                  gap: 16px;
-
-                  p {
-                    color: $grey-1;
-                    display: flex;
-                    align-items: baseline;
-                    font-size: 14px;
-                    text-transform: uppercase;
-
-                    .list-title {
-                      font-family: $oswald;
-                      font-weight: 800;
-                      white-space: nowrap;
-                    }
-                  }
-                }
-
-                .view-project {
-                  display: flex;
-                  align-items: center;
-                  justify-content: center;
-                  gap: 4px;
-                  margin: auto;
-                  margin-bottom: 0;
-                  text-decoration: none;
-                  transition-duration: 200ms;
-
-                  &:hover {
-                    opacity: 0.6;
-                  }
-
-                  p {
-                    color: $navy;
-                    font-family: $oswald;
-                    font-size: 16px;
-                    text-transform: uppercase;
-                    position: relative;
-                  }
-
-                  .chevron-forward {
-                    display: flex;
-                    color: $navy;
-                    font-family: $oswald;
-                  }
-                }
-              }
-            }
-
-            .thumbnail {
-              position: absolute;
-              object-fit: contain;
-              top: 0;
-              width: 300px;
-              height: 100%;
-              z-index: -1;
-
-              &.cover {
-                object-fit: cover;
-              }
-
-              &.top {
-                object-position: 0% 0%;
-              }
-            }
+          &.cover {
+            object-fit: cover;
           }
-        }
 
-        .portfolio-description {
-          display: inline-block;
-          padding-left: 4px;
-          padding-right: 4px;
-          text-align: center;
-          vertical-align: middle;
-          width: 50%;
-        }
-
-        .overlay-img {
-          position: absolute;
-          top: 50%;
-          left: 50%;
-          transform: translate(-50%, -50%);
-          -ms-transform: translate(-50%, -50%);
-          overflow: hidden;
+          &.top {
+            object-position: 0% 0%;
+          }
         }
       }
     }
   }
-}
 
-@keyframes slide-up {
-  from {
-    transform: translateY(100%);
-  }
-  to {
-    transform: translateY(0%);
-  }
-}
+  &__item {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 24px;
 
-@keyframes slide-down {
-  from {
-    transform: translateY(0%);
+    @media screen and (min-width: 768px) {
+      flex-direction: row;
+
+      &:nth-of-type(2n) {
+        flex-direction: row-reverse;
+      }
+    }
   }
-  to {
-    transform: translateY(100%);
+
+  &__info {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    flex-basis: 50%;
+
+    p {
+      color: $grey-1;
+      display: flex;
+      align-items: baseline;
+      font-size: 14px;
+      text-transform: uppercase;
+
+      .list-title {
+        font-family: $oswald;
+        font-weight: 800;
+        white-space: nowrap;
+      }
+    }
+
+    .view-project {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      margin: auto;
+      margin-bottom: 0;
+      text-decoration: none;
+      transition-duration: 200ms;
+
+      &:hover {
+        opacity: 0.6;
+      }
+
+      p {
+        color: $navy;
+        font-family: $oswald;
+        font-size: 16px;
+        text-transform: uppercase;
+        position: relative;
+      }
+
+      .chevron-forward {
+        display: flex;
+        color: $navy;
+        font-family: $oswald;
+      }
+    }
+  }
+
+  h3 {
+    margin-bottom: 12px;
+    text-align: center;
+    color: $navy;
+  }
+
+  h4 {
+    margin-bottom: 2px;
   }
 }
 
@@ -187,24 +133,6 @@
   }
   100% {
     background-position: -50%;
-  }
-}
-
-@-webkit-keyframes slide-up {
-  from {
-    transform: translateY(100%);
-  }
-  to {
-    transform: translateY(0%);
-  }
-}
-
-@-webkit-keyframes slide-down {
-  from {
-    transform: translateY(0%);
-  }
-  to {
-    transform: translateY(100%);
   }
 }
 

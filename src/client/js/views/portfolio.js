@@ -133,47 +133,41 @@ const Portfolio = () => {
   ];
 
   return (
-    <section className="portfolio-container" id="portfolio">
-      <div className="portfolio-categories">
+    <section className="portfolio__container" id="portfolio">
+      <div className="portfolio__categories">
         {projectTypes.map((projectType, index) => (
-          <div key={index} className="portfolio-category">
+          <div key={index} className="portfolio__category">
             {projectType.title && <h3 data-aos="zoom-in">{projectType.title}</h3>}
-
-            <div className="thumbnails-container">
+            <div className="thumbnails__container">
               {projectType.projects?.map((project, index) => (
-                <div key={index} data-aos="fade-up" data-aos-delay={project.aosDelay} data-aos="fade-up" data-aos-anchor-placement="center-bottom">
-                  <h4>{project.title}:</h4>
-                  <div className="thumbnail-container">
-                    <div className="thumbnail-wrapper">
-                      <div className="thumbnail-overlay">
-                        <div className="overlay-content">
-                          <div className="project-info">
-                            <h4>{project.name}</h4>
-                            <p>
-                              <span className="list-title">Tech Stack:</span>
-                              &nbsp;
-                              <span className="list">{project.techStack}</span>
-                            </p>
-                          </div>
-                          {project.name === "Internal Ordering" ? (
-                            <Link to="/internal-ordering/" className="view-project">
-                              <p>View project</p>
-                              <div className="chevron-forward">
-                                <ion-icon name="chevron-forward-outline"></ion-icon>
-                              </div>
-                            </Link>
-                          ) : (
-                            <a href={project.link} className="view-project" target={project.image.target} rel="noreferrer">
-                              <p>View project</p>
-                              <div className="chevron-forward">
-                                <ion-icon name="chevron-forward-outline"></ion-icon>
-                              </div>
-                            </a>
-                          )}
-                        </div>
-                      </div>
-                      <img src={project.image.src} className={`thumbnail ${project.image.position || ""}`} alt={project.image.alt} />
+                <div key={index} className="portfolio__item">
+                  <div className="thumbnail__container">
+                    <img src={project.image.src} className={`thumbnail ${project.image.position || ""}`} alt={project.image.alt} />
+                  </div>
+                  <div className="portfolio__info">
+                    <div className="project__text">
+                      <h4>{project.name}</h4>
+                      <p>
+                        <span className="list-title">Tech Stack:</span>
+                        &nbsp;
+                        <span className="list">{project.techStack}</span>
+                      </p>
                     </div>
+                    {project.name === "Internal Ordering" ? (
+                      <Link to="/internal-ordering/" className="view-project">
+                        <p>View project</p>
+                        <div className="chevron-forward">
+                          <ion-icon name="chevron-forward-outline"></ion-icon>
+                        </div>
+                      </Link>
+                    ) : (
+                      <a href={project.link} className="view-project" target={project.image.target} rel="noreferrer">
+                        <p>View project</p>
+                        <div className="chevron-forward">
+                          <ion-icon name="chevron-forward-outline"></ion-icon>
+                        </div>
+                      </a>
+                    )}
                   </div>
                 </div>
               ))}
