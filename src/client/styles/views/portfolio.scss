@@ -12,7 +12,7 @@
   &__categories {
     display: flex;
     flex-direction: column;
-    gap: 40px;
+    gap: 104px;
   }
 
   &__category {
@@ -61,7 +61,7 @@
     @media screen and (min-width: 768px) {
       flex-direction: row;
 
-      &:nth-of-type(2n) {
+      &:nth-of-type(even) {
         flex-direction: row-reverse;
       }
     }
@@ -87,17 +87,24 @@
       }
     }
 
+    &:nth-child(even) {
+      .view-project {
+        margin-left: auto;
+      }
+    }
+
     .view-project {
       display: flex;
       align-items: center;
       gap: 4px;
-      margin: auto;
+      margin-top: auto;
       margin-bottom: 0;
       text-decoration: none;
-      transition-duration: 200ms;
+      width: fit-content;
 
       &:hover {
         opacity: 0.6;
+        transition-duration: 200ms;
       }
 
       p {
