@@ -32,8 +32,11 @@
         border: 1px solid $grey-1;
         display: flex;
         position: relative;
-        overflow: hidden;
         flex-basis: 50%;
+
+        @media screen and (min-width: 768px) {
+          overflow: hidden;
+        }
 
         .thumbnail {
           object-fit: contain;
@@ -100,11 +103,11 @@
       margin-top: auto;
       margin-bottom: 0;
       text-decoration: none;
+      transition-duration: 200ms;
       width: fit-content;
 
       &:hover {
         opacity: 0.6;
-        transition-duration: 200ms;
       }
 
       p {
