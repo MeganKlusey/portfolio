@@ -21,7 +21,7 @@ body {
   }
 
   .about-container,
-  .portfolio-container,
+  .portfolio__container,
   .contact-container {
     display: flex;
     align-items: center;
@@ -34,7 +34,7 @@ body {
       width: 80%;
     }
 
-    &:not(.portfolio-container) {
+    &:not(.portfolio__container) {
       width: 80%;
     }
 
