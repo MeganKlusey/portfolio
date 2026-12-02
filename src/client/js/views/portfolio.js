@@ -21,7 +21,6 @@ const Portfolio = () => {
         {
           title: "Internal Ordering (design + dev)",
           name: "Internal Ordering",
-          aosDelay: null,
           techStack: `Figma, Laravel, JavaScript, HTML5, SCSS`,
           link: "/internal-ordering/",
           image: {
@@ -34,7 +33,6 @@ const Portfolio = () => {
         {
           title: "WSM Industries (collaborative dev)",
           name: "WSM Industries",
-          aosDelay: 50,
           techStack: `WordPress, Tailwind, JavaScript, ScrollMagic`,
           link: "https://wsm-ind.com/",
           image: {
@@ -47,7 +45,6 @@ const Portfolio = () => {
         {
           title: "SEKO (collaborative dev)",
           name: "SEKO",
-          aosDelay: 100,
           techStack: `PHP (Yii2), Tailwind, jQuery, GSAP, ScrollMagic`,
           link: "https://www.seko.com/global/",
           image: {
@@ -60,7 +57,6 @@ const Portfolio = () => {
         {
           title: "Domino Jewellery (collaborative dev)",
           name: "Domino Jewellery",
-          aosDelay: 150,
           techStack: `PHP (Yii2), Tailwind, jQuery`,
           link: "https://www.dominojewellery.com/en/",
           image: {
@@ -79,7 +75,6 @@ const Portfolio = () => {
         {
           title: "Modo - Landing Page (dev)",
           name: "Modo - Landing Page",
-          aosDelay: null,
           techStack: `WordPress, PHP, HTML5, SCSS, JavaScript`,
           link: "https://ac9a2890.modo-3xr.pages.dev",
           image: {
@@ -92,7 +87,6 @@ const Portfolio = () => {
         {
           title: "myMedium (design + dev)",
           name: "myMedium",
-          aosDelay: 50,
           techStack: `React, Tailwind, jQuery, REST API, Node.js`,
           link: "https://meganklusey.github.io/mymedium/",
           image: {
@@ -105,7 +99,6 @@ const Portfolio = () => {
         {
           title: "The 10 Vinyls (design + dev)",
           name: "The 10 Vinyls",
-          aosDelay: 100,
           techStack: `Vue.js, SCSS, TypeScript`,
           link: "https://meganklusey.github.io/the-10-vinyls/",
           image: {
@@ -118,7 +111,6 @@ const Portfolio = () => {
         {
           title: "Hello World / Bye World (design + dev)",
           name: "Hello World / Bye World",
-          aosDelay: 150,
           techStack: "GSAP, SVG, SCSS, JavaScript",
           link: "https://codepen.io/Megan-K/pen/vEBBKxg/",
           image: {
