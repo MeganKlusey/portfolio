@@ -1,7 +1,9 @@
 "use strict";
 
-import React from "react";
+import React, { useEffect, useRef } from "react";
 import { Link } from "react-router-dom";
+import { gsap } from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
 
 import Modo from "../img/modo.png";
 import MyMedium from "../img/mymedium.png";
@@ -12,7 +14,31 @@ import InternalOrdering from "../img/internal-ordering-new.png";
 import SEKO from "../img/seko.png";
 import DominoJewellery from "../img/domino-jewellery.png";
 
+gsap.registerPlugin(ScrollTrigger);
+
 const Portfolio = () => {
+  const containerRef = useRef(null);
+
+  useEffect(() => {
+    const ctx = gsap.context(() => {
+      gsap.utils.toArray(".portfolio__item").forEach((item) => {
+        const thumbnail = item.querySelector(".thumbnail__container");
+
+        gsap.from(thumbnail, {
+          scrollTrigger: {
+            trigger: thumbnail,
+            start: "top 85%",
+          },
+          y: 50,
+          autoAlpha: 0,
+          duration: 0.8,
+        });
+      });
+    }, containerRef);
+
+    return () => ctx.revert();
+  }, []);
+
   const projectTypes = [
     {
       type: "professional",
@@ -125,7 +151,7 @@ const Portfolio = () => {
   ];
 
   return (
-    <section className="portfolio__container" id="portfolio">
+    <section className="portfolio__container" id="portfolio" ref={containerRef}>
       <div className="portfolio__categories">
         {projectTypes.map((projectType, index) => (
           <div key={index} className="portfolio__category">
