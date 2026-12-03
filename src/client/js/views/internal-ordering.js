@@ -2,8 +2,8 @@
 
 import React from "react";
 
-import InternalOrderingOld from "../img/internal-ordering-old.png";
-import InternalOrderingNew from "../img/internal-ordering-new.png";
+import InternalOrderingOld from "../../assets/img/internal-ordering-old.png";
+import InternalOrderingNew from "../../assets/img/internal-ordering-new.png";
 
 const InternalOrdering = () => {
   return (

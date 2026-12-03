@@ -5,14 +5,14 @@ import { Link } from "react-router-dom";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
-import Modo from "../img/modo.png";
-import MyMedium from "../img/mymedium.png";
-import The10Vinyls from "../img/the-10-vinyls.png";
-import HelloWorldByeWorld from "../img/hello-world-bye-world.png";
-import WSMIndustries from "../img/wsm-industries.png";
-import InternalOrdering from "../img/internal-ordering-new.png";
-import SEKO from "../img/seko.png";
-import DominoJewellery from "../img/domino-jewellery.png";
+import Modo from "../../assets/img/modo.png";
+import MyMedium from "../../assets/img/mymedium.png";
+import The10Vinyls from "../../assets/img/the-10-vinyls.png";
+import HelloWorldByeWorld from "../../assets/img/hello-world-bye-world.png";
+import WSMIndustries from "../../assets/img/wsm-industries.png";
+import InternalOrdering from "../../assets/img/internal-ordering-new.png";
+import SEKO from "../../assets/img/seko.png";
+import DominoJewellery from "../../assets/img/domino-jewellery.png";
 
 gsap.registerPlugin(ScrollTrigger);
 
