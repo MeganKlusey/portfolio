@@ -30,6 +30,10 @@ module.exports = {
         test: /\.(png|svg|jpg|jpeg|gif)$/i,
         type: "asset/resource",
       },
+      {
+        test: /\.(mp4|webm|ogg)$/i,
+        type: "asset/resource",
+      },
     ],
   },
   plugins: [
