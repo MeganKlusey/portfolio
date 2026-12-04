@@ -81,6 +81,10 @@
     gap: 16px;
     flex-basis: 50%;
 
+    h4 {
+      font-size: 20px;
+    }
+
     p {
       color: $grey-1;
       display: flex;
@@ -129,10 +133,6 @@
     margin-bottom: 12px;
     text-align: center;
     color: $navy;
-  }
-
-  h4 {
-    margin-bottom: 2px;
   }
 }
 

@@ -166,10 +166,9 @@ const Portfolio = () => {
                       </video>
                     )}
                   </div>
-
                   <div className="portfolio__info">
                     <div className="project__text">
-                      <h4>{project.name}</h4>
+                      <h4 className="project__name">{project.name}</h4>
                       <p>
                         <span className="list-title">Tech Stack:</span>
                         &nbsp;
