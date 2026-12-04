@@ -9,7 +9,7 @@ import Modo from "../../assets/img/modo.png";
 import MyMedium from "../../assets/img/mymedium.png";
 import The10Vinyls from "../../assets/img/the-10-vinyls.png";
 import HelloWorldByeWorld from "../../assets/img/hello-world-bye-world.png";
-import WSMIndustries from "../../assets/img/wsm-industries.png";
+import WSMIndustries from "../../assets/video/WSM.mp4";
 import InternalOrdering from "../../assets/img/internal-ordering-new.png";
 import SEKO from "../../assets/img/seko.png";
 import DominoJewellery from "../../assets/img/domino-jewellery.png";
@@ -61,10 +61,9 @@ const Portfolio = () => {
           name: "WSM Industries",
           techStack: `WordPress, Tailwind, JavaScript, ScrollMagic`,
           link: "https://wsm-ind.com/",
-          image: {
+          video: {
             src: WSMIndustries,
             alt: "WSM Industries thumbnail",
-            position: "cover top",
             target: "_blank",
           },
         },
@@ -160,8 +159,14 @@ const Portfolio = () => {
               {projectType.projects?.map((project, index) => (
                 <div key={index} className="portfolio__item">
                   <div className="thumbnail__container">
-                    <img src={project.image.src} className={`thumbnail ${project.image.position || ""}`} alt={project.image.alt} />
+                    {project.image && <img src={project.image.src} className={`thumbnail ${project.image.position || ""}`} alt={project.image.alt} />}
+                    {project.video && (
+                      <video className="portfolio__video" autoPlay playsInline loop muted>
+                        <source src={project.video.src} type="video/mp4"></source>
+                      </video>
+                    )}
                   </div>
+
                   <div className="portfolio__info">
                     <div className="project__text">
                       <h4>{project.name}</h4>
@@ -179,7 +184,7 @@ const Portfolio = () => {
                         </div>
                       </Link>
                     ) : (
-                      <a href={project.link} className="view-project" target={project.image.target} rel="noreferrer">
+                      <a href={project.link} className="view-project" target={project.image?.target || project.video?.target} rel="noreferrer">
                         <p>View project</p>
                         <div className="chevron-forward">
                           <ion-icon name="chevron-forward-outline"></ion-icon>
