@@ -67,6 +67,10 @@
 
       &:nth-of-type(even) {
         flex-direction: row-reverse;
+
+        .view-project {
+          margin-left: auto;
+        }
       }
     }
   }
@@ -88,12 +92,6 @@
         font-family: $oswald;
         font-weight: 800;
         white-space: nowrap;
-      }
-    }
-
-    &:nth-child(even) {
-      .view-project {
-        margin-left: auto;
       }
     }
 
