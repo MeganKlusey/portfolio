@@ -5,14 +5,14 @@ import { Link } from "react-router-dom";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
-import Modo from "../../assets/img/modo.png";
-import MyMedium from "../../assets/img/mymedium.png";
-import The10Vinyls from "../../assets/img/the-10-vinyls.png";
-import HelloWorldByeWorld from "../../assets/img/hello-world-bye-world.png";
+import Modo from "../../assets/video/modo.mp4";
+import MyMedium from "../../assets/video/mymedium.mp4";
+import The10Vinyls from "../../assets/video/the-10-vinyls.mp4";
+import HelloWorld from "../../assets/video/hello-world.mp4";
 import WSMIndustries from "../../assets/video/WSM.mp4";
-import InternalOrdering from "../../assets/img/internal-ordering-new.png";
-import SEKO from "../../assets/img/seko.png";
-import DominoJewellery from "../../assets/img/domino-jewellery.png";
+import TSL from "../../assets/video/TSL.mp4";
+import SEKO from "../../assets/video/SEKO.mp4";
+import DominoJewellery from "../../assets/video/domino-jewellery.mp4";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -45,18 +45,6 @@ const Portfolio = () => {
       title: `Professional Projects (includes collaborative agency portfolio)`,
       projects: [
         {
-          title: "Internal Ordering (design + dev)",
-          name: "Internal Ordering",
-          techStack: `Figma, Laravel, JavaScript, HTML5, SCSS`,
-          link: "/internal-ordering/",
-          image: {
-            src: InternalOrdering,
-            alt: "Internal Ordering thumbnail",
-            position: null,
-            target: null,
-          },
-        },
-        {
           title: "WSM Industries (collaborative dev)",
           name: "WSM Industries",
           techStack: `WordPress, Tailwind, JavaScript, ScrollMagic`,
@@ -72,10 +60,9 @@ const Portfolio = () => {
           name: "SEKO",
           techStack: `PHP (Yii2), Tailwind, jQuery, GSAP, ScrollMagic`,
           link: "https://www.seko.com/global/",
-          image: {
+          video: {
             src: SEKO,
             alt: "SEKO thumbnail",
-            position: "cover top",
             target: "_blank",
           },
         },
@@ -84,11 +71,21 @@ const Portfolio = () => {
           name: "Domino Jewellery",
           techStack: `PHP (Yii2), Tailwind, jQuery`,
           link: "https://www.dominojewellery.com/en/",
-          image: {
+          video: {
             src: DominoJewellery,
             alt: "Domino Jewellery thumbnail",
-            position: "cover top",
             target: "_blank",
+          },
+        },
+        {
+          title: "TSL",
+          name: "TSL",
+          techStack: `WordPress`,
+          link: "https://tslprojects.com/",
+          video: {
+            src: TSL,
+            alt: "TSL thumbnail",
+            target: null,
           },
         },
       ],
@@ -102,10 +99,9 @@ const Portfolio = () => {
           name: "Modo - Landing Page",
           techStack: `WordPress, PHP, HTML5, SCSS, JavaScript`,
           link: "https://ac9a2890.modo-3xr.pages.dev",
-          image: {
+          video: {
             src: Modo,
             alt: "Modo thumbnail",
-            position: null,
             target: "_blank",
           },
         },
@@ -114,10 +110,9 @@ const Portfolio = () => {
           name: "myMedium",
           techStack: `React, Tailwind, jQuery, REST API, Node.js`,
           link: "https://meganklusey.github.io/mymedium/",
-          image: {
+          video: {
             src: MyMedium,
             alt: "My Medium thumbnail",
-            position: null,
             target: "_blank",
           },
         },
@@ -126,10 +121,9 @@ const Portfolio = () => {
           name: "The 10 Vinyls",
           techStack: `Vue.js, SCSS, TypeScript`,
           link: "https://meganklusey.github.io/the-10-vinyls/",
-          image: {
+          video: {
             src: The10Vinyls,
             alt: "The 10 Vinyls thumbnail",
-            position: null,
             target: "_blank",
           },
         },
@@ -138,10 +132,9 @@ const Portfolio = () => {
           name: "Hello World / Bye World",
           techStack: "GSAP, SVG, SCSS, JavaScript",
           link: "https://codepen.io/Megan-K/pen/vEBBKxg/",
-          image: {
-            src: HelloWorldByeWorld,
+          video: {
+            src: HelloWorld,
             alt: "Hello World / Bye World thumbnail",
-            position: "cover",
             target: "_blank",
           },
         },
@@ -150,11 +143,15 @@ const Portfolio = () => {
   ];
 
   return (
-    <section className="portfolio__container" id="portfolio" ref={containerRef}>
+    <section className="portfolio portfolio__container" id="portfolio" ref={containerRef}>
       <div className="portfolio__categories">
         {projectTypes.map((projectType, index) => (
           <div key={index} className="portfolio__category">
-            {projectType.title && <h3 data-aos="zoom-in">{projectType.title}</h3>}
+            {projectType.title && (
+              <h3 className="category__title" data-aos="zoom-in">
+                {projectType.title}
+              </h3>
+            )}
             <div className="thumbnails__container">
               {projectType.projects?.map((project, index) => (
                 <div key={index} className="portfolio__item">
