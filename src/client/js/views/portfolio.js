@@ -97,7 +97,7 @@ const Portfolio = () => {
         {
           title: "Modo - Landing Page (dev)",
           name: "Modo - Landing Page",
-          techStack: `WordPress, PHP, HTML5, SCSS, JavaScript`,
+          techStack: `WordPress, PHP, HTML5, SCSS, JavaScript, GSAP, ScrollMagic`,
           link: "https://ac9a2890.modo-3xr.pages.dev",
           video: {
             src: Modo,

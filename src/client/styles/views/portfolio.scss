@@ -75,14 +75,26 @@
     }
   }
 
+  .category__title {
+    margin-bottom: 12px;
+    text-align: center;
+    color: $navy;
+  }
+
   &__info {
     display: flex;
     flex-direction: column;
     gap: 16px;
     flex-basis: 50%;
 
+    .project__text {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
     h4 {
-      font-size: 20px;
+      font-size: 24px;
     }
 
     p {
@@ -127,12 +139,6 @@
         font-family: $oswald;
       }
     }
-  }
-
-  h3 {
-    margin-bottom: 12px;
-    text-align: center;
-    color: $navy;
   }
 }
 
