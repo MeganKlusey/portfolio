@@ -18,9 +18,7 @@ const Contact = () => {
     <section className="contact-container" id="contact">
       <div className="contact-form-wrapper">
         <p className="contact-description" data-aos="zoom-in">
-          Please get in touch by using the form below or by e&#8209;mailing
-          <br />
-          <a href="mailto:megan.klusey@hotmail.co.uk">megan.klusey@hotmail.co.uk</a>
+          Please get in touch by using the form below or by e&#8209;mailing&nbsp;<a href="mailto:megan.klusey@hotmail.co.uk">megan.klusey@hotmail.co.uk</a>
         </p>
         <br />
         <form
