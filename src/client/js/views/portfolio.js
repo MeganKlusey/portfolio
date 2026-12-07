@@ -47,8 +47,6 @@ const Portfolio = () => {
       link: "https://ac9a2890.modo-3xr.pages.dev",
       video: {
         src: Modo,
-        alt: "Modo thumbnail",
-        target: "_blank",
       },
     },
     {
@@ -58,8 +56,6 @@ const Portfolio = () => {
       link: "https://wsm-ind.com/",
       video: {
         src: WSMIndustries,
-        alt: "WSM Industries thumbnail",
-        target: "_blank",
       },
     },
     {
@@ -69,8 +65,6 @@ const Portfolio = () => {
       link: "https://www.seko.com/global/",
       video: {
         src: SEKO,
-        alt: "SEKO thumbnail",
-        target: "_blank",
       },
     },
     {
@@ -80,8 +74,6 @@ const Portfolio = () => {
       link: "https://www.dominojewellery.com/en/",
       video: {
         src: DominoJewellery,
-        alt: "Domino Jewellery thumbnail",
-        target: "_blank",
       },
     },
     {
@@ -91,7 +83,6 @@ const Portfolio = () => {
       link: "https://tslprojects.com/",
       video: {
         src: TSL,
-        alt: "TSL thumbnail",
         target: null,
       },
     },
@@ -102,8 +93,6 @@ const Portfolio = () => {
       link: "https://meganklusey.github.io/mymedium/",
       video: {
         src: MyMedium,
-        alt: "My Medium thumbnail",
-        target: "_blank",
       },
     },
     {
@@ -113,8 +102,6 @@ const Portfolio = () => {
       link: "https://meganklusey.github.io/the-10-vinyls/",
       video: {
         src: The10Vinyls,
-        alt: "The 10 Vinyls thumbnail",
-        target: "_blank",
       },
     },
     {
@@ -124,8 +111,6 @@ const Portfolio = () => {
       link: "https://codepen.io/Megan-K/pen/vEBBKxg/",
       video: {
         src: HelloWorld,
-        alt: "Hello World / Bye World thumbnail",
-        target: "_blank",
       },
     },
   ];
@@ -151,21 +136,12 @@ const Portfolio = () => {
                   <span className="list">{project.techStack}</span>
                 </p>
               </div>
-              {project.name === "Internal Ordering" ? (
-                <Link to="/internal-ordering/" className="view-project">
-                  <p>View project</p>
-                  <div className="chevron-forward">
-                    <ion-icon name="chevron-forward-outline"></ion-icon>
-                  </div>
-                </Link>
-              ) : (
-                <a href={project.link} className="view-project" target={project.image?.target || project.video?.target} rel="noreferrer">
-                  <p>View project</p>
-                  <div className="chevron-forward">
-                    <ion-icon name="chevron-forward-outline"></ion-icon>
-                  </div>
-                </a>
-              )}
+              <a href={project.link} className="view-project" target="_blank" rel="noreferrer">
+                <p>View project</p>
+                <div className="chevron-forward">
+                  <ion-icon name="chevron-forward-outline"></ion-icon>
+                </div>
+              </a>
             </div>
           </div>
         ))}
