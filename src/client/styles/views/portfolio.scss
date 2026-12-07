@@ -9,49 +9,29 @@
     margin: 0 auto;
   }
 
-  &__categories {
+  &__items {
     display: flex;
     flex-direction: column;
-    gap: 104px;
-  }
-
-  &__category {
-    display: flex;
-    flex-direction: column;
+    justify-content: center;
+    flex-wrap: wrap;
     align-items: center;
-    gap: 24px;
+    gap: 104px;
+    width: 100%;
 
-    .thumbnails__container {
+    .video__container {
+      border: 1px solid $grey-1;
       display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 104px;
-      width: 100%;
+      position: relative;
+      flex-basis: 50%;
 
-      .thumbnail__container {
-        border: 1px solid $grey-1;
-        display: flex;
-        position: relative;
-        flex-basis: 50%;
+      @media screen and (min-width: 768px) {
+        overflow: hidden;
+      }
 
-        @media screen and (min-width: 768px) {
-          overflow: hidden;
-        }
-
-        .thumbnail,
-        .portfolio__video {
-          object-fit: contain;
-          height: 100%;
-          width: 100%;
-
-          &.cover {
-            object-fit: cover;
-          }
-
-          &.top {
-            object-position: 0% 0%;
-          }
-        }
+      .portfolio__video {
+        object-fit: contain;
+        height: 100%;
+        width: 100%;
       }
     }
   }
@@ -73,12 +53,6 @@
         }
       }
     }
-  }
-
-  .category__title {
-    margin-bottom: 12px;
-    text-align: center;
-    color: $navy;
   }
 
   &__info {
