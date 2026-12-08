@@ -45,27 +45,6 @@ const About = () => {
           improvements, such as refining responsive layouts to ensure a consistent experience across devices.
           <br />
           <br />
-          My experience includes technologies such as&nbsp;
-          <span>
-            <strong>WordPress</strong>,&nbsp;
-          </span>
-          <span>
-            <strong>HTML</strong>,&nbsp;
-          </span>
-          <span>
-            <strong>SCSS</strong>,&nbsp;
-          </span>
-          <span>
-            <strong>JavaScript</strong>,&nbsp;
-          </span>
-          <span>
-            <strong>React</strong>,&nbsp;
-          </span>
-          and&nbsp;
-          <span>
-            <strong>Vue.js</strong>,&nbsp;
-          </span>
-          which are demonstrated in the projects below.
         </p>
       </div>
     </section>
