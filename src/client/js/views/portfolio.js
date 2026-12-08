@@ -21,7 +21,7 @@ const Portfolio = () => {
 
   useEffect(() => {
     const ctx = gsap.context(() => {
-      gsap.utils.toArray(".portfolio__item").forEach((item) => {
+      gsap.utils.toArray(".project").forEach((item) => {
         const video = item.querySelector(".video__container");
 
         gsap.from(video, {
@@ -41,77 +41,76 @@ const Portfolio = () => {
 
   const projects = [
     {
-      title: "Modo - Landing Page (dev)",
       name: "Modo - Landing Page",
       techStack: `WordPress, PHP, HTML5, SCSS, JavaScript, GSAP, ScrollMagic`,
       link: "https://ac9a2890.modo-3xr.pages.dev",
       video: {
         src: Modo,
       },
+      list: ["Test 1", "Test 2", "Test 3"],
     },
     {
-      title: "WSM Industries (collaborative dev)",
       name: "WSM Industries",
       techStack: `WordPress, Tailwind, JavaScript, ScrollMagic`,
       link: "https://wsm-ind.com/",
       video: {
         src: WSMIndustries,
       },
+      list: ["Test 1", "Test 2"],
     },
     {
-      title: "SEKO (collaborative dev)",
       name: "SEKO",
       techStack: `PHP (Yii2), Tailwind, jQuery, GSAP, ScrollMagic`,
       link: "https://www.seko.com/global/",
       video: {
         src: SEKO,
       },
+      list: ["Test 1", "Test 2"],
     },
     {
-      title: "Domino Jewellery (collaborative dev)",
       name: "Domino Jewellery",
       techStack: `PHP (Yii2), Tailwind, jQuery`,
       link: "https://www.dominojewellery.com/en/",
       video: {
         src: DominoJewellery,
       },
+      list: ["Test 1", "Test 2"],
     },
     {
-      title: "TSL",
       name: "TSL",
       techStack: `WordPress`,
       link: "https://tslprojects.com/",
       video: {
         src: TSL,
-        target: null,
       },
+      list: ["Test 1", "Test 2"],
     },
     {
-      title: "myMedium (design + dev)",
       name: "myMedium",
       techStack: `React, Tailwind, jQuery, REST API, Node.js`,
       link: "https://meganklusey.github.io/mymedium/",
       video: {
         src: MyMedium,
       },
+      list: ["Test 1", "Test 2"],
     },
     {
-      title: "The 10 Vinyls (design + dev)",
       name: "The 10 Vinyls",
       techStack: `Vue.js, SCSS, TypeScript`,
       link: "https://meganklusey.github.io/the-10-vinyls/",
       video: {
         src: The10Vinyls,
       },
+      list: ["Test 1", "Test 2"],
     },
     {
-      title: "Hello World / Bye World (design + dev)",
       name: "Hello World / Bye World",
       techStack: "GSAP, SVG, SCSS, JavaScript",
       link: "https://codepen.io/Megan-K/pen/vEBBKxg/",
       video: {
         src: HelloWorld,
       },
+      list: ["Test 1", "Test 2"],
     },
   ];
 
@@ -119,7 +118,7 @@ const Portfolio = () => {
     <section className="portfolio portfolio__container" id="portfolio" ref={containerRef}>
       <div className="portfolio__items">
         {projects.map((project, index) => (
-          <div key={index} className="portfolio__item">
+          <div key={index} className="project">
             <div className="video__container">
               {project.video && (
                 <video className="portfolio__video" autoPlay playsInline loop muted>
@@ -127,14 +126,21 @@ const Portfolio = () => {
                 </video>
               )}
             </div>
-            <div className="portfolio__info">
+            <div className="project__info">
               <div className="project__text">
                 <h4 className="project__name">{project.name}</h4>
-                <p>
-                  <span className="list-title">Tech Stack:</span>
+                <p className="project__tech">
+                  <span className="project__tech-title">Tech Stack:</span>
                   &nbsp;
-                  <span className="list">{project.techStack}</span>
+                  <span className="project__tech-list">{project.techStack}</span>
                 </p>
+                <ul className="project__details">
+                  {project.list.map((item, index) => (
+                    <li key={index} className="project__detail">
+                      {item}
+                    </li>
+                  ))}
+                </ul>
               </div>
               <a href={project.link} className="view-project" target="_blank" rel="noreferrer">
                 <p>View project</p>
