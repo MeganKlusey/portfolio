@@ -1,23 +1,32 @@
-window.onload = function () {
+window.onload = async function () {
   AOS.init();
 
-  VANTA.BIRDS({
-    el: ".hero-container",
-    color1: 0xb7e2e0,
-    color2: 0x5b79c0,
-    mouseControls: true,
-    touchControls: true,
-    minHeight: 200.0,
-    minWidth: 200.0,
-    scale: 1.0,
-    scaleMobile: 1.0,
-    backgroundColor: 0xffffff,
-    colorMode: "lerpGradient",
-    birdSize: 3.1,
-    separation: 50.0,
-    wingSpan: 40.0,
-    quantity: 2.0,
-  });
+  try {
+    await import("./birds");
+
+    if (window.VANTA && window.THREE) {
+      window.VANTA.BIRDS({
+        el: ".hero-container",
+        THREE: window.THREE,
+        color1: 0xb7e2e0,
+        color2: 0x5b79c0,
+        mouseControls: true,
+        touchControls: true,
+        minHeight: 200,
+        minWidth: 200,
+        scale: 1,
+        scaleMobile: 1,
+        backgroundColor: 0xffffff,
+        colorMode: "lerpGradient",
+        birdSize: 3.1,
+        separation: 50,
+        wingSpan: 40,
+        quantity: 2,
+      });
+    }
+  } catch (error) {
+    console.warn("Bird animation unavailable:", error);
+  }
 
   let scrollLink = $(".scroll");
 
