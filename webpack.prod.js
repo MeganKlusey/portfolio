@@ -23,14 +23,16 @@ module.exports = {
         test: /\.(png|svg|jpg|jpeg|gif)$/i,
         type: "asset/resource",
       },
+      {
+        test: /\.(mp4|webm|ogg)$/i,
+        type: "asset/resource",
+      },
     ],
   },
   plugins: [
     new HtmlWebPackPlugin({
       template: "./src/client/views/index.html",
       filename: "./index.html",
-      favicon: "src/client/js/img/icon.png",
-    }),
       favicon: "src/client/assets/img/icon.png",
     }),
   ],
