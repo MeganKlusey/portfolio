@@ -31,10 +31,7 @@ module.exports = {
       filename: "./index.html",
       favicon: "src/client/js/img/icon.png",
     }),
-
-    new HtmlWebPackPlugin({
-      template: "./src/client/views/internal-ordering.html",
-      filename: "internal-ordering/index.html",
+      favicon: "src/client/assets/img/icon.png",
     }),
   ],
 };

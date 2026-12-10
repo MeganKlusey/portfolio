@@ -42,11 +42,6 @@ module.exports = {
       filename: "index.html",
     }),
 
-    new HtmlWebPackPlugin({
-      template: "./src/client/views/internal-ordering.html",
-      filename: "internal-ordering/index.html",
-    }),
-
     new CleanWebpackPlugin(),
   ],
 };
