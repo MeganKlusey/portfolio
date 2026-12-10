@@ -7,7 +7,6 @@ import About from "./js/views/about";
 import Portfolio from "./js/views/portfolio";
 import Contact from "./js/views/contact";
 
-import "../client/js/birds";
 import "../client/js/script";
 import "../client/styles/styles.scss";
 
