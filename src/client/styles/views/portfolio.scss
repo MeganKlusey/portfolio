@@ -108,6 +108,12 @@
       }
     }
 
+    &__note {
+      list-style: none;
+      font-size: 18px;
+      font-style: italic;
+    }
+
     .view-project {
       display: flex;
       align-items: center;

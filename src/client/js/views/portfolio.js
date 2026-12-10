@@ -82,12 +82,18 @@ const Portfolio = () => {
     },
     {
       name: "Domino Jewellery",
-      techStack: `PHP (Yii2), Tailwind, jQuery`,
+      techStack: `PHP (Yii2), Tailwind, jQuery, Vue.js`,
       link: "https://www.dominojewellery.com/en/",
       video: {
         src: DominoJewellery,
       },
-      list: ["Test 1", "Test 2"],
+      list: [
+        "Collaborated on the website's redevelopment, helping translate the client's vision for an elegant, modern brand into its online experience.",
+        "Worked on the front-end development, testing and back-end integration of a Vue.js product-filtering widget.",
+      ],
+      notes: [
+        "This project showcases the version I worked on, before the website was redesigned with updated branding and changes to some components.",
+      ],
     },
     {
       name: "TSL",
@@ -160,6 +166,14 @@ const Portfolio = () => {
                 <ul className="project__details">
                   {project.list.map((item, index) => (
                     <li key={index} className="project__detail">
+                      {item}
+                    </li>
+                  ))}
+                </ul>
+                <br />
+                <ul className="project__notes">
+                  {project.notes?.map((item, index) => (
+                    <li key={index} className="project__note">
                       {item}
                     </li>
                   ))}
