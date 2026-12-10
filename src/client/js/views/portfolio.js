@@ -56,12 +56,16 @@ const Portfolio = () => {
     },
     {
       name: "WSM Industries",
-      techStack: `WordPress, Tailwind, JavaScript, ScrollMagic`,
+      techStack: `WordPress, PHP, Tailwind CSS, JavaScript`,
       link: "https://wsm-ind.com/",
       video: {
         src: WSMIndustries,
       },
-      list: ["Test 1", "Test 2"],
+      list: [
+        "Collaborated with two developers on a full website rebuild to support the company's transition from regional to global brand positioning.",
+        "Developed custom post types to organise and manage website content.",
+        "Created reusable, customisable Gutenberg blocks to give the client greater control over page content.",
+      ],
     },
     {
       name: "SEKO",
