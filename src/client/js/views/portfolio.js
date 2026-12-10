@@ -98,12 +98,19 @@ const Portfolio = () => {
     },
     {
       name: "TSL",
-      techStack: `WordPress`,
+      techStack: `WordPress, PHP, ACF, SCSS, jQuery`,
       link: "https://tslprojects.com/",
       video: {
         src: TSL,
       },
-      list: ["Test 1", "Test 2"],
+      list: [
+        "Collaborated as part of an agency team on the redevelopment of the TSL website.",
+        "Worked on an experimental homepage featuring scroll-led video, animated backgrounds and parallax scrolling to create a more immersive visual experience.",
+        "Created custom post types and ACF fields to give the client flexibility in managing website content.",
+      ],
+      notes: [
+        "This project showcases the version I worked on. The site has since undergone a redesign.",
+      ],
     },
     {
       name: "myMedium",
