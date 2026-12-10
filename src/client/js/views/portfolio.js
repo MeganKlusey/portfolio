@@ -170,14 +170,16 @@ const Portfolio = () => {
                     </li>
                   ))}
                 </ul>
-                <br />
-                <ul className="project__notes">
-                  {project.notes?.map((item, index) => (
-                    <li key={index} className="project__note">
-                      {item}
-                    </li>
-                  ))}
-                </ul>
+                {project.notes?.length && (
+                  <ul className="project__notes">
+                    <br />
+                    {project.notes?.map((item, index) => (
+                      <li key={index} className="project__note">
+                        {item}
+                      </li>
+                    ))}
+                  </ul>
+                )}
               </div>
               <a
                 href={project.link}
