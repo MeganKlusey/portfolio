@@ -75,6 +75,7 @@ const Portfolio = () => {
         src: SEKO,
       },
       list: [
+        "Worked as part of a team of multiple designers and developers.",
         "Contributed to rebuilding a key revenue-driving contact form, implementing validation and error handling, and manually testing user journeys and edge cases.",
         "Added animations to bring the website to life, including an animated world map and image gallery transitions.",
         "Developed reusable UI components shared across multiple regional websites, maintaining consistency and avoiding duplicated code.",
@@ -88,7 +89,7 @@ const Portfolio = () => {
         src: DominoJewellery,
       },
       list: [
-        "Collaborated on the website's redevelopment, helping translate the client's vision for an elegant, modern brand into its online experience.",
+        "Collaborated with an agency team on the website redevelopment, working towards the client's vision for an elegant, modern brand into its online experience.",
         "Worked on the front-end development, testing and back-end integration of a Vue.js product-filtering widget.",
       ],
       notes: [
