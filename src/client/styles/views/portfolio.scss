@@ -73,17 +73,11 @@
     }
 
     &__tech {
-      color: $grey-1;
+      color: $blue-3;
       display: flex;
       align-items: baseline;
       font-size: 16px;
       text-transform: uppercase;
-
-      &-title {
-        font-family: $oswald;
-        font-weight: 800;
-        white-space: nowrap;
-      }
     }
 
     &__details {

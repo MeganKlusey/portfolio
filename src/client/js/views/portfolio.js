@@ -41,13 +41,18 @@ const Portfolio = () => {
 
   const projects = [
     {
-      name: "Modo - Landing Page",
+      name: "Modo Museum",
       techStack: `WordPress, PHP, HTML5, SCSS, JavaScript, GSAP, ScrollMagic`,
       link: "https://ac9a2890.modo-3xr.pages.dev",
       video: {
         src: Modo,
       },
-      list: ["Test 1", "Test 2", "Test 3"],
+      list: [
+        "Independently developed the landing page from scratch, using an existing Webflow design as a reference for the layout and animations.",
+        "Implemented a range of animations and interactive effects using a combination of GSAP and CSS animations.",
+        "Built four different carousel types using vanilla JavaScript, without relying on carousel libraries.",
+        "Developed responsive layouts and refined carousel functionality to ensure consistent behaviour across devices and browsers.",
+      ],
     },
     {
       name: "WSM Industries",
@@ -115,13 +120,23 @@ const Portfolio = () => {
   ];
 
   return (
-    <section className="portfolio portfolio__container" id="portfolio" ref={containerRef}>
+    <section
+      className="portfolio portfolio__container"
+      id="portfolio"
+      ref={containerRef}
+    >
       <div className="portfolio__items">
         {projects.map((project, index) => (
           <div key={index} className="project">
             <div className="video__container">
               {project.video && (
-                <video className="portfolio__video" autoPlay playsInline loop muted>
+                <video
+                  className="portfolio__video"
+                  autoPlay
+                  playsInline
+                  loop
+                  muted
+                >
                   <source src={project.video.src} type="video/mp4"></source>
                 </video>
               )}
@@ -130,9 +145,9 @@ const Portfolio = () => {
               <div className="project__text">
                 <h4 className="project__name">{project.name}</h4>
                 <p className="project__tech">
-                  <span className="project__tech-title">Tech Stack:</span>
-                  &nbsp;
-                  <span className="project__tech-list">{project.techStack}</span>
+                  <span className="project__tech-list">
+                    {project.techStack}
+                  </span>
                 </p>
                 <ul className="project__details">
                   {project.list.map((item, index) => (
@@ -142,7 +157,12 @@ const Portfolio = () => {
                   ))}
                 </ul>
               </div>
-              <a href={project.link} className="view-project" target="_blank" rel="noreferrer">
+              <a
+                href={project.link}
+                className="view-project"
+                target="_blank"
+                rel="noreferrer"
+              >
                 <p>View project</p>
                 <div className="chevron-forward">
                   <ion-icon name="chevron-forward-outline"></ion-icon>
