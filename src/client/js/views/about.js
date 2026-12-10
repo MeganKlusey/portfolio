@@ -12,10 +12,11 @@ const About = () => {
 
   useEffect(() => {
     const ctx = gsap.context(() => {
-      SplitText.create(".aboutText", {
+      SplitText.create(".about__text", {
         type: "lines",
         autoSplit: true,
         reduceWhiteSpace: false,
+
         onSplit(self) {
           return gsap.from(self.lines, {
             duration: 0.8,
@@ -37,7 +38,7 @@ const About = () => {
   return (
     <section className="about-container" id="about" ref={containerRef}>
       <div>
-        <p className="aboutText">
+        <p className="about__text">
           <strong>I have 5 years of commercial experience building clean, user-focused websites and web applications within a digital agency environment, alongside recent design work.</strong>
           <br />
           <br />

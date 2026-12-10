@@ -3,8 +3,14 @@
 .about-container {
   color: $grey-1;
 
-  p {
+  > div {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .about__text {
     text-wrap: pretty;
+    width: 100%;
 
     span {
       display: inline-block;
