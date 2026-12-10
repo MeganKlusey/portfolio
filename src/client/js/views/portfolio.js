@@ -48,7 +48,8 @@ const Portfolio = () => {
         src: Modo,
       },
       list: [
-        "Independently developed the landing page from scratch, using an existing design as a reference for the layout and animations.",
+        "Personal project.",
+        "Developed the landing page from scratch, using an existing design as a reference for the layout and animations.",
         "Implemented a range of animations and interactive effects using a combination of GSAP and CSS animations.",
         "Built four different carousel types using vanilla JavaScript, without relying on carousel libraries.",
         "Developed responsive layouts and refined carousel functionality to ensure consistent behaviour across devices and browsers.",
@@ -62,7 +63,8 @@ const Portfolio = () => {
         src: WSMIndustries,
       },
       list: [
-        "Collaborated with two developers on a full website rebuild to support the company's transition from regional to global brand positioning.",
+        "Collaborative agency work.",
+        "Worked on a full website rebuild to support the company's transition from regional to global brand positioning.",
         "Developed custom post types to organise and manage website content.",
         "Created reusable, customisable Gutenberg blocks to give the client greater control over page content.",
       ],
@@ -75,7 +77,7 @@ const Portfolio = () => {
         src: SEKO,
       },
       list: [
-        "Worked as part of a team of multiple designers and developers.",
+        "Collaborative agency work.",
         "Contributed to rebuilding a key revenue-driving contact form, implementing validation and error handling, and manually testing user journeys and edge cases.",
         "Added animations to bring the website to life, including an animated world map and image gallery transitions.",
         "Developed reusable UI components shared across multiple regional websites, maintaining consistency and avoiding duplicated code.",
@@ -89,7 +91,8 @@ const Portfolio = () => {
         src: DominoJewellery,
       },
       list: [
-        "Collaborated with an agency team on the website redevelopment, working towards the client's vision for an elegant, modern brand into its online experience.",
+        "Collaborative agency work.",
+        "Contributed to the website redevelopment, working towards the client's vision for an elegant, modern brand into its online experience.",
         "Worked on the front-end development, testing and back-end integration of a Vue.js product-filtering widget.",
       ],
       notes: [
@@ -104,7 +107,7 @@ const Portfolio = () => {
         src: TSL,
       },
       list: [
-        "Collaborated as part of an agency team on the redevelopment of the TSL website.",
+        "Collaborative agency work.",
         "Worked on an experimental homepage featuring scroll-led video, animated backgrounds and parallax scrolling to create a more immersive visual experience.",
         "Created custom post types and ACF fields to give the client flexibility in managing website content.",
       ],
@@ -120,6 +123,7 @@ const Portfolio = () => {
         src: MyMedium,
       },
       list: [
+        "Personal project.",
         "Integrated the Guardian API to fetch and display the latest new articles, handling edge cases when processing API data.",
         "Used React state and localStorage to implement articles favouriting and author following, preserving user activity.",
         "Added small UX details, including a typing animation, animated button interaction and a time-based greeting, alongisde responsive layouts for desktop, tablet and mobile.",
@@ -132,7 +136,12 @@ const Portfolio = () => {
       video: {
         src: The10Vinyls,
       },
-      list: ["Test 1", "Test 2"],
+      list: [
+        "Personal project.",
+        "Built a basic storefront inspired by Apple's Top 100 Albums, featuring a selection of ten vinyl records.",
+        "Implemented album quantity controls using state management, handling edge cases when switching beween manual input and incremenent/decrement buttons, with a maximum qunatity of 100 per item.",
+        "Added interactive hover effects, including album-specific background colours, tilting album covers and sliding vinyl animations.",
+      ],
     },
     {
       name: "Hello World / Bye World",
