@@ -48,7 +48,7 @@ const Portfolio = () => {
         src: Modo,
       },
       list: [
-        "Independently developed the landing page from scratch, using an existing Webflow design as a reference for the layout and animations.",
+        "Independently developed the landing page from scratch, using an existing design as a reference for the layout and animations.",
         "Implemented a range of animations and interactive effects using a combination of GSAP and CSS animations.",
         "Built four different carousel types using vanilla JavaScript, without relying on carousel libraries.",
         "Developed responsive layouts and refined carousel functionality to ensure consistent behaviour across devices and browsers.",
@@ -119,7 +119,11 @@ const Portfolio = () => {
       video: {
         src: MyMedium,
       },
-      list: ["Test 1", "Test 2"],
+      list: [
+        "Integrated the Guardian API to fetch and display the latest new articles, handling edge cases when processing API data.",
+        "Used React state and localStorage to implement articles favouriting and author following, preserving user activity.",
+        "Added small UX details, including a typing animation, animated button interaction and a time-based greeting, alongisde responsive layouts for desktop, tablet and mobile.",
+      ],
     },
     {
       name: "The 10 Vinyls",
