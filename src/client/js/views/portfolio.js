@@ -69,12 +69,16 @@ const Portfolio = () => {
     },
     {
       name: "SEKO",
-      techStack: `PHP (Yii2), Tailwind, jQuery, GSAP, ScrollMagic`,
+      techStack: `PHP (Yii2), Tailwind CSS, jQuery, GSAP, ScrollMagic`,
       link: "https://www.seko.com/global/",
       video: {
         src: SEKO,
       },
-      list: ["Test 1", "Test 2"],
+      list: [
+        "Contributed to rebuilding a key revenue-driving contact form, implementing validation and error handling, and manually testing user journeys and edge cases.",
+        "Added animations to bring the website to life, including an animated world map and image gallery transitions.",
+        "Developed reusable UI components shared across multiple regional websites, maintaining consistency and avoiding duplicated code.",
+      ],
     },
     {
       name: "Domino Jewellery",
