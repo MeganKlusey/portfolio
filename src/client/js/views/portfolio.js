@@ -150,7 +150,12 @@ const Portfolio = () => {
       video: {
         src: HelloWorld,
       },
-      list: ["Test 1", "Test 2"],
+      list: [
+        "Personal project.",
+        "Explored GSAP timelines and CSS animations of SVG elements.",
+        "Created a scroll-triggered day-to-night sequence, animating the sun and moon along SVG motion paths as the sky transitions from blue to purple.",
+        "Coordinated the appearance and flickering of stars, moon animations and text transitions, creating a cohesive visual experience.",
+      ],
     },
   ];
 
