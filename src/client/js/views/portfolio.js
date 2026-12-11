@@ -92,7 +92,7 @@ const Portfolio = () => {
       },
       list: [
         "Collaborative agency work.",
-        "Contributed to the website redevelopment, working towards the client's vision for an elegant, modern brand into its online experience.",
+        "Contributed to the website redevelopment, helping bring the client's vision for an elegant, modern jewellery brand to life online.",
         "Worked on the front-end development, testing and back-end integration of a Vue.js product-filtering widget.",
       ],
       notes: [
@@ -124,9 +124,9 @@ const Portfolio = () => {
       },
       list: [
         "Personal project.",
-        "Integrated the Guardian API to fetch and display the latest new articles, handling edge cases when processing API data.",
-        "Used React state and localStorage to implement articles favouriting and author following, preserving user activity.",
-        "Added small UX details, including a typing animation, animated button interaction and a time-based greeting, alongisde responsive layouts for desktop, tablet and mobile.",
+        "Integrated the Guardian API to fetch and display the latest news articles, handling edge cases when processing API data.",
+        "Used React state and localStorage to implement article favouriting and author following, preserving user activity.",
+        "Added small UX details, including a typing animation, animated button interaction and a time-based greeting, alongside responsive layouts for desktop, tablet and mobile.",
       ],
     },
     {
@@ -139,7 +139,7 @@ const Portfolio = () => {
       list: [
         "Personal project.",
         "Built a basic storefront inspired by Apple's Top 100 Albums, featuring a selection of ten vinyl records.",
-        "Implemented album quantity controls using state management, handling edge cases when switching beween manual input and incremenent/decrement buttons, with a maximum qunatity of 100 per item.",
+        "Implemented album quantity controls using state management, handling edge cases when switching between manual input and increment/decrement buttons, with a maximum quantity of 100 per item.",
         "Added interactive hover effects, including album-specific background colours, tilting album covers and sliding vinyl animations.",
       ],
     },
@@ -152,7 +152,7 @@ const Portfolio = () => {
       },
       list: [
         "Personal project.",
-        "Explored GSAP timelines and CSS animations of SVG elements.",
+        "Explored GSAP timelines and CSS animations to bring SVG elements to life.",
         "Created a scroll-triggered day-to-night sequence, animating the sun and moon along SVG motion paths as the sky transitions from blue to purple.",
         "Coordinated the appearance and flickering of stars, moon animations and text transitions, creating a cohesive visual experience.",
       ],
