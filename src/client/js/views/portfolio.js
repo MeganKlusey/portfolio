@@ -63,7 +63,7 @@ const Portfolio = () => {
         src: WSMIndustries,
       },
       list: [
-        "Collaborative agency work.",
+        "Commercial collaborative agency work.",
         "Worked on a full website rebuild to support the company's transition from regional to global brand positioning.",
         "Developed custom post types to organise and manage website content.",
         "Created reusable, customisable Gutenberg blocks to give the client greater control over page content.",
@@ -77,7 +77,7 @@ const Portfolio = () => {
         src: SEKO,
       },
       list: [
-        "Collaborative agency work.",
+        "Commercial collaborative agency work.",
         "Contributed to rebuilding a key revenue-driving contact form, implementing validation and error handling, and manually testing user journeys and edge cases.",
         "Added animations to bring the website to life, including an animated world map and image gallery transitions.",
         "Developed reusable UI components shared across multiple regional websites, maintaining consistency and avoiding duplicated code.",
@@ -91,7 +91,7 @@ const Portfolio = () => {
         src: DominoJewellery,
       },
       list: [
-        "Collaborative agency work.",
+        "Commercial collaborative agency work.",
         "Contributed to the website redevelopment, helping bring the client's vision for an elegant, modern jewellery brand to life online.",
         "Worked on the front-end development, testing and back-end integration of a Vue.js product-filtering widget.",
       ],
@@ -107,7 +107,7 @@ const Portfolio = () => {
         src: TSL,
       },
       list: [
-        "Collaborative agency work.",
+        "Commercial collaborative agency work.",
         "Worked on an experimental homepage featuring scroll-led video, animated backgrounds and parallax scrolling to create a more immersive visual experience.",
         "Created custom post types and ACF fields to give the client flexibility in managing website content.",
       ],
