@@ -142,20 +142,6 @@ window.onload = async function () {
     }, 1000);
   });
 
-  $(".thumbnail-wrapper").mouseenter(function () {
-    $(this)
-      .children(".thumbnail-overlay")
-      .removeClass("slide-down")
-      .addClass("slide-up");
-  });
-
-  $(".thumbnail-wrapper").mouseleave(function () {
-    $(this)
-      .children(".thumbnail-overlay")
-      .removeClass("slide-up")
-      .addClass("slide-down");
-  });
-
   $("#submit").hover(
     function () {
       $(this).addClass("shine");
