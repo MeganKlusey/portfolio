@@ -75,22 +75,59 @@ window.onload = async function () {
     resizeHeader();
   });
 
+  $(window).resize(function () {
+    resizeHeader();
+  });
+
   function resizeHeader() {
     const isHomePage = window.location.pathname === "/";
     const navItems = ["about", "portfolio", "contact"];
 
-    const isShrunk = !isHomePage || document.documentElement.scrollTop > ($(window).width() > 676 ? 160 : 100);
+    const isShrunk =
+      !isHomePage ||
+      document.documentElement.scrollTop >
+        ($(window).width() > 676 ? 160 : 100);
 
     $("header").toggleClass("shrunk", isShrunk);
 
-    $("header .title-wrapper .base").css("fontSize", isShrunk ? "55px" : "120px");
-    $("header .title-wrapper .gradient").css("fontSize", isShrunk ? "55px" : "120px");
-    $("header .title-wrapper a .base").css("color", isShrunk ? "#b8b8b8" : "transparent");
+    $("header .title-wrapper .base").css(
+      "fontSize",
+      isShrunk ? "55px" : "120px",
+    );
+    $("header .title-wrapper .gradient").css(
+      "fontSize",
+      isShrunk ? "55px" : "120px",
+    );
+    $("header .title-wrapper a .base").css(
+      "color",
+      isShrunk ? "#b8b8b8" : "transparent",
+    );
 
     $.each(navItems, function (i, item) {
-      $(`header .${item}-wrapper .base`).css("fontSize", isShrunk ? "28px" : "36px");
-      $(`header .${item}-wrapper .gradient`).css("fontSize", isShrunk ? "28px" : "36px");
-      $(`header .${item}-wrapper a .base`).css("color", isShrunk ? "#b8b8b8" : "transparent");
+      $(`header .${item}-wrapper .base`).css(
+        "fontSize",
+        isShrunk
+          ? $(window).width() > 676
+            ? "28px"
+            : "24px"
+          : $(window).width() > 676
+            ? "36px"
+            : "24px",
+      );
+      $(`header .${item}-wrapper .gradient`).css(
+        "fontSize",
+        isShrunk
+          ? $(window).width() > 676
+            ? "28px"
+            : "24px"
+          : $(window).width() > 676
+            ? "36px"
+            : "24px",
+      );
+      $(`header .${item}-wrapper a .base`).css(
+        "color",
+        isShrunk ? "#b8b8b8" : "transparent",
+      );
     });
   }
 
@@ -99,16 +136,24 @@ window.onload = async function () {
   $("#gform").on("submit", function (e) {
     $(".contact-form-wrapper *").fadeOut(1000);
     setTimeout(() => {
-      $("<p>Thank you, your message has been sent.</p>").appendTo(".contact-form-wrapper");
+      $("<p>Thank you, your message has been sent.</p>").appendTo(
+        ".contact-form-wrapper",
+      );
     }, 1000);
   });
 
   $(".thumbnail-wrapper").mouseenter(function () {
-    $(this).children(".thumbnail-overlay").removeClass("slide-down").addClass("slide-up");
+    $(this)
+      .children(".thumbnail-overlay")
+      .removeClass("slide-down")
+      .addClass("slide-up");
   });
 
   $(".thumbnail-wrapper").mouseleave(function () {
-    $(this).children(".thumbnail-overlay").removeClass("slide-up").addClass("slide-down");
+    $(this)
+      .children(".thumbnail-overlay")
+      .removeClass("slide-up")
+      .addClass("slide-down");
   });
 
   $("#submit").hover(
