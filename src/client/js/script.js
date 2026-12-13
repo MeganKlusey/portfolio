@@ -1,6 +1,4 @@
 window.onload = async function () {
-  AOS.init();
-
   try {
     await import("./birds");
 
