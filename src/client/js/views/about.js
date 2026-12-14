@@ -39,13 +39,23 @@ const About = () => {
     <section className="about-container" id="about" ref={containerRef}>
       <div>
         <p className="about__text">
-          <strong>I have 5 years of commercial experience building clean, user-focused websites and web applications within a digital agency environment, alongside recent design work.</strong>
+          <strong>
+            I have 5 years of commercial experience building clean, user-focused
+            websites and web applications within a digital agency environment.
+          </strong>
           <br />
           <br />
-          I've worked closely with designers, developers, and project managers to deliver high-quality websites for a range of clients. Alongside development, I regularly test usability and identify
-          improvements, such as refining responsive layouts to ensure a consistent experience across devices.
+          I've worked closely with designers, developers, and project managers
+          to deliver high-quality websites for a range of clients. Alongside
+          development, I also regularly test usability to identify opportunities
+          to enhance the overall user experience.
           <br />
           <br />
+          My specialisation in front-end development has allowed me to explore
+          my creative side, something that has always resonated with me. I take
+          pride in the finer details, and enjoy going beyond the expected to
+          create experiences that are not only intuitive and enjoyable to use,
+          but also have a little something extra that makes them memorable.
         </p>
       </div>
     </section>
