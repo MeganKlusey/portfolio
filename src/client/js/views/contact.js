@@ -18,7 +18,7 @@ const Contact = () => {
     <section className="contact-container" id="contact">
       <div className="contact-form-wrapper">
         <p className="contact-description">
-          Please get in touch by using the form below or by
+          If interested, please get in touch by using the form below or by
           e&#8209;mailing&nbsp;
           <a href="mailto:megan.klusey@hotmail.co.uk">
             megan.klusey@hotmail.co.uk
