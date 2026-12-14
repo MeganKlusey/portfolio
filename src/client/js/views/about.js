@@ -40,8 +40,9 @@ const About = () => {
       <div>
         <p className="about__text">
           <strong>
-            I have 5 years of commercial experience building clean, user-focused
-            websites and web applications within a digital agency environment.
+            I have five years of commercial experience building clean,
+            user-focused websites and web applications within a digital agency
+            environment.
           </strong>
           <br />
           <br />
